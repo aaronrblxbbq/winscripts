@@ -5,11 +5,10 @@ These 15 scripts are defensive, local auditing and learning exercises.
 They are designed for a Windows PC you own or are authorized to administer.
 
 INSTALLATION
-1. Download and extract this ZIP to a folder such as Desktop\CyberLab.
-2. Run individual .bat files by double-clicking them.
-3. Start with a normal user account. Only use an elevated terminal when a
+1. Run individual .bat files by double-clicking them.
+2. Start with a normal user account. Only use an elevated terminal when a
    specific read-only audit requires access that your account lacks.
-4. Reports are generally saved to your Desktop or shown in the console.
+3. Reports are generally saved to your Desktop or shown in the console.
 
 SCRIPT GUIDE
 01 System Baseline: saves systeminfo and recent installed hotfixes.
